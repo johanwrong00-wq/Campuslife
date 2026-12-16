@@ -1,0 +1,1072 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+    color: #263449;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   NAVIGATION
+================================= */
+
+header {
+    background-color: #102a43;
+    padding: 18px 7%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #62c4e8;
+}
+
+
+/* =================================
+   HOME PAGE - HERO SECTION
+================================= */
+
+.hero {
+    min-height: 430px;
+    background:
+        linear-gradient(
+            rgba(16, 42, 67, 0.78),
+            rgba(16, 42, 67, 0.78)
+        ),
+        url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1")
+        center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.welcome {
+    color: #62c4e8;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    margin-bottom: 25px;
+}
+
+/* Hero Image */
+
+.hero-image {
+    flex: 1;
+    padding: 20px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+
+/* =================================
+   BUTTONS
+================================= */
+
+.btn {
+    display: inline-block;
+    background-color: #1598c5;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background-color: #087ca5;
+}
+
+
+/* =================================
+   INTRODUCTION
+================================= */
+
+.intro {
+    text-align: center;
+    padding: 55px 10%;
+}
+
+.intro h2 {
+    color: #102a43;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    max-width: 750px;
+    margin: auto;
+}
+
+
+/* =================================
+   HOME PAGE - FEATURE CARDS
+================================= */
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px 7% 60px;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    flex: 1 1 240px;
+    max-width: 350px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+}
+
+.feature-card h3 {
+    color: #102a43;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    margin-bottom: 18px;
+}
+
+.feature-card a {
+    color: #0786b1;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* =================================
+   WHY CAMPUSCONNECT
+================================= */
+
+.why-us {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: #f2f5f8;
+}
+
+.why-container {
+    display: flex;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.why-card {
+    flex: 1;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.why-card h3 {
+    color: #164b78;
+}
+
+
+/* =================================
+   OPPORTUNITIES
+================================= */
+
+.opportunities {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #164b78;
+    color: white;
+}
+
+.opportunities p {
+    max-width: 650px;
+    margin: 20px auto;
+    line-height: 1.7;
+}
+
+.opportunities .btn {
+    display: inline-block;
+    background: white;
+    color: #164b78;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+
+/* =================================
+   ABOUT AND OTHER PAGE BANNERS
+================================= */
+
+.page-banner {
+    background-color: #102a43;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.page-banner h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.page-banner p {
+    color: #c5d9e8;
+}
+
+
+/* =================================
+   ABOUT PAGE - CONTENT
+================================= */
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 10%;
+    background-color: white;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    color: #102a43;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    margin-bottom: 18px;
+    line-height: 1.8;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+
+/* Mission and Vision */
+
+.about-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px 7% 70px;
+    flex-wrap: wrap;
+}
+
+.info-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    flex: 1 1 250px;
+    max-width: 450px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+    border-left: 5px solid #0786b1;
+}
+
+.info-card h2 {
+    color: #0786b1;
+    margin-bottom: 15px;
+}
+
+.info-card p {
+    line-height: 1.8;
+}
+
+
+/* Core Values */
+
+.core-values {
+    padding: 60px 8%;
+    text-align: center;
+    background: #f2f5f8;
+}
+
+.section-description {
+    margin: 15px 0 30px;
+}
+
+.values-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.value-card {
+    background: white;
+    padding: 25px 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.value-card:hover {
+    transform: translateY(-6px);
+}
+
+.value-card h3 {
+    color: #164b78;
+    margin-bottom: 12px;
+}
+
+
+/* Community Section */
+
+.community-section {
+    background: #164b78;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.community-section p {
+    max-width: 650px;
+    margin: 20px auto;
+    line-height: 1.8;
+}
+
+.community-section .btn {
+    display: inline-block;
+    background: white;
+    color: #164b78;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+
+/* =================================
+   DEPARTMENTS PAGE
+================================= */
+
+/* Introduction */
+
+.department-intro {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 8%;
+    background-color: white;
+}
+
+.department-intro-text {
+    flex: 1;
+}
+
+.department-intro-text h2 {
+    color: #102a43;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.department-intro-text p {
+    color: #526477;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.department-main-image {
+    flex: 1;
+}
+
+.department-main-image img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+
+/* Department Button */
+
+.department-btn {
+    display: inline-block;
+    background-color: #1598c5;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.department-btn:hover {
+    background-color: #087ca5;
+}
+
+
+/* Departments Section */
+
+.departments-section {
+    background-color: #f2f5f8;
+    padding: 60px 7%;
+    text-align: center;
+}
+
+.departments-section > h2 {
+    color: #102a43;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.department-description {
+    color: #526477;
+    margin-bottom: 35px;
+    line-height: 1.7;
+}
+
+
+/* Department Cards */
+
+.department-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 30px 0 10px;
+}
+
+.department-card {
+    background-color: white;
+    flex: 1 1 260px;
+    max-width: 350px;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+    transition: transform 0.3s;
+}
+
+.department-card:hover {
+    transform: translateY(-5px);
+}
+
+.department-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.department-card h2 {
+    color: #102a43;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.department-card p {
+    color: #526477;
+    line-height: 1.7;
+}
+
+
+/* Department Benefits */
+
+.department-benefits {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: white;
+}
+
+.department-benefits > h2 {
+    color: #102a43;
+    font-size: 28px;
+    margin-bottom: 35px;
+}
+
+.benefits-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.benefit-card {
+    background-color: #f2f5f8;
+    padding: 30px 20px;
+    border-radius: 12px;
+    border-bottom: 4px solid #0786b1;
+}
+
+.benefit-card h3 {
+    color: #164b78;
+    margin-bottom: 15px;
+}
+
+.benefit-card p {
+    color: #526477;
+    line-height: 1.7;
+}
+
+
+/* Department Call to Action */
+
+.department-cta {
+    background-color: #164b78;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.department-cta h2 {
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.department-cta p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+
+/* =================================
+   CAMPUS LIFE PAGE
+================================= */
+
+/* Campus Introduction */
+
+.campus-intro {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 8%;
+}
+
+.campus-intro-text {
+    flex: 1;
+}
+
+.campus-intro-text h2 {
+    color: #102a43;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.campus-intro-text p {
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.campus-main-image {
+    flex: 1;
+}
+
+.campus-main-image img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+
+/* Activities Section */
+
+.activities {
+    padding: 60px 8%;
+    background: #f2f5f8;
+}
+
+.activities-heading {
+    text-align: center;
+    color: #102a43;
+    font-size: 30px;
+}
+
+.activities-description {
+    text-align: center;
+    margin: 15px 0 35px;
+}
+
+
+/* Activity Cards */
+
+.activity-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.activity-card {
+    background-color: white;
+    flex: 1 1 260px;
+    max-width: 350px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+    transition: transform 0.3s;
+}
+
+.activity-card:hover {
+    transform: translateY(-5px);
+}
+
+.activity-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.activity-content {
+    padding: 22px;
+}
+
+.activity-content h2 {
+    color: #102a43;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.activity-content p {
+    color: #526477;
+    line-height: 1.7;
+}
+
+
+/* Student Experience */
+
+.student-experience {
+    background: #164b78;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.student-experience h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.student-experience p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.experience-btn {
+    display: inline-block;
+    background: white;
+    color: #164b78;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 25px;
+}
+
+
+/* Participation */
+
+.participation {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.participation h2 {
+    color: #102a43;
+    margin-bottom: 35px;
+}
+
+.participation-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.participation-card {
+    background: #f2f5f8;
+    padding: 30px 20px;
+    border-radius: 12px;
+    border-bottom: 4px solid #0786b1;
+}
+
+.participation-card h3 {
+    color: #164b78;
+    margin-bottom: 15px;
+}
+
+.participation-card p {
+    line-height: 1.7;
+}
+
+
+/* =================================
+   CONTACT PAGE
+================================= */
+
+/* Contact Container */
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 35px;
+    padding: 50px 8%;
+    flex-wrap: wrap;
+    background: #f8fafc;
+}
+
+
+/* Contact Information */
+
+.contact-info {
+    background-color: #102a43;
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    flex: 1 1 250px;
+    max-width: 350px;
+}
+
+.contact-info h2 {
+    margin-bottom: 25px;
+}
+
+.contact-info p {
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+
+/* Contact Photo */
+
+.contact-photo img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+
+/* Contact Form */
+
+.contact-form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    flex: 1 1 300px;
+    max-width: 550px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+}
+
+.contact-form h2 {
+    color: #102a43;
+    margin-bottom: 12px;
+}
+
+.form-description {
+    color: #526477;
+    margin-bottom: 25px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccd5df;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #1598c5;
+    border-color: #1598c5;
+}
+
+
+/* Submit Button */
+
+.contact-form button {
+    background-color: #1598c5;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #087ca5;
+}
+
+
+/* FAQ Section */
+
+.contact-faq {
+    padding: 60px 8%;
+    text-align: center;
+    background: #f2f5f8;
+}
+
+.contact-faq h2 {
+    color: #102a43;
+    margin-bottom: 35px;
+}
+
+.faq-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.faq-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    text-align: left;
+}
+
+.faq-card h3 {
+    color: #0786b1;
+    margin-bottom: 12px;
+}
+
+.faq-card p {
+    line-height: 1.7;
+    color: #526477;
+}
+
+
+/* Contact Invitation */
+
+.contact-invitation {
+    background: #164b78;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.contact-invitation p {
+    margin: 18px 0;
+}
+
+.contact-btn {
+    display: inline-block;
+    background: white;
+    color: #164b78;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background-color: #102a43;
+    color: white;
+    text-align: left;
+    padding: 35px 8%;
+    font-size: 18px;
+}
+
+.footer-info h3 {
+    margin-bottom: 20px;
+}
+
+footer p {
+    margin: 12px 0;
+}
+
+footer .copyright {
+    text-align: center;
+    margin-top: 30px;
+    color: #b8c7d9;
+    font-size: 14px;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    /* Navigation */
+    .navbar {
+        flex-direction: column;
+    }
+
+    /* Home */
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-image img {
+        height: 250px;
+    }
+
+    .why-container {
+        flex-direction: column;
+    }
+
+    /* About */
+    .about-content {
+        flex-direction: column;
+    }
+
+    .about-image img {
+        height: 250px;
+    }
+
+    .about-grid {
+        flex-direction: column;
+    }
+
+    .values-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Departments */
+    .department-intro {
+        flex-direction: column;
+    }
+
+    .department-main-image img {
+        height: 250px;
+    }
+
+    .department-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .department-card {
+        max-width: 100%;
+    }
+
+    .benefits-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Campus Life */
+    .campus-intro {
+        flex-direction: column;
+    }
+
+    .campus-main-image img {
+        height: 250px;
+    }
+
+    .activity-card {
+        max-width: 100%;
+    }
+
+    .participation-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Contact */
+    .contact-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .contact-info,
+    .contact-form {
+        max-width: 100%;
+    }
+
+    .faq-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Smaller Mobile Screens */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero {
+        min-height: 350px;
+    }
+
+}
